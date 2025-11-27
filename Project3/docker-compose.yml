@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      dockerfile: Dockerfile
+    container_name: go-app-2
+    ports:
+      - "8080:8080"
+      # TODO: Точно ли такой докер композ должен быть для второго сервиса если запускать и то и то?

@@ -1,0 +1,7 @@
+services:
+  app:
+    build:
+      dockerfile: Dockerfile
+    container_name: go-app-2
+    ports:
+      - "8080:8080"
